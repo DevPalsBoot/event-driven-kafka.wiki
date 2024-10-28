@@ -3,7 +3,7 @@
 
 ---
 
-### V[버전]
+### [V1.0.0](https://github.com/DevPalsBoot/event-driven-kafka/milestone/1)
 > **버전 설명**: 해당 버전의 주요 업데이트나 변경 사항에 대한 간략한 설명을 작성합니다.  
 > **릴리즈 날짜**: YYYY-MM-DD  
 > **주요 변경사항**: 
@@ -14,6 +14,6 @@
 
 ### 트러블슈팅 목록
 
-#### 1. [이슈 제목](https://이슈트래커URL/이슈번호)
-#### 2. [이슈 제목](https://이슈트래커URL/이슈번호)
+#### 1. [Dockerfile COPY 실패](https://github.com/DevPalsBoot/event-driven-kafka/issues/4)
+
 
