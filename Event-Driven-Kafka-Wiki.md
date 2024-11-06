@@ -15,5 +15,5 @@
 ### 트러블슈팅 목록
 
 #### 1. [Dockerfile COPY 실패](https://github.com/DevPalsBoot/event-driven-kafka/issues/4)
-
+#### 2. [도커 컴포즈로 실행 시 백엔드, 레포트 서버가 뜨지 않는 오류](https://github.com/DevPalsBoot/event-driven-kafka/issues/13)
 
